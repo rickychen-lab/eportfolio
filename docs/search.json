@@ -1,0 +1,268 @@
+[
+  {
+    "objectID": "skills.html",
+    "href": "skills.html",
+    "title": "Skills Development",
+    "section": "",
+    "text": "Completing a challenging data analysis assignment has given me confidence in my ability to persevere with support. My academic aspirations motivate me, but developing a regular study routine remains a priority. I will use my planned reading sessions and weekly reviews to build consistency, checking whether I have completed the sessions and taken notes. Study reminders would help."
+  },
+  {
+    "objectID": "skills.html#personal-effectiveness",
+    "href": "skills.html#personal-effectiveness",
+    "title": "Skills Development",
+    "section": "",
+    "text": "Completing a challenging data analysis assignment has given me confidence in my ability to persevere with support. My academic aspirations motivate me, but developing a regular study routine remains a priority. I will use my planned reading sessions and weekly reviews to build consistency, checking whether I have completed the sessions and taken notes. Study reminders would help."
+  },
+  {
+    "objectID": "skills.html#employability",
+    "href": "skills.html#employability",
+    "title": "Skills Development",
+    "section": "Employability",
+    "text": "Employability\nI believe employers value problem-solving skills and team communication. In a classroom group discussion, I shared my ideas and explained my reasoning. My classmates responded and discussed the ideas with me. I want to improve my problem-solving skills, particularly planning the steps of a solution and translating them into code. When reproducing an analysis, I will write down the steps before implementing them in code."
+  },
+  {
+    "objectID": "skills.html#academic-development",
+    "href": "skills.html#academic-development",
+    "title": "Skills Development",
+    "section": "Academic Development",
+    "text": "Academic Development\nWhen reading Chinese-language papers, I usually begin with the abstract to identify the research question, methods and conclusions. I am concerned that I may find it difficult to follow the reasoning in English-language papers, so I plan to use the same three questions to guide my reading and check my understanding. I would like someone to guide me through a paper and help me understand its reasoning and research methods."
+  },
+  {
+    "objectID": "skills.html#research-development",
+    "href": "skills.html#research-development",
+    "title": "Skills Development",
+    "section": "Research Development",
+    "text": "Research Development\nMy experience of cleaning and standardising student assessment data using SQL, Excel and Python has strengthened my confidence in data preparation. My priority is to understand when different analytical methods are appropriate. During my literature reading, I will examine one method at a time, focusing on the research questions it addresses, its data requirements and why the authors selected it.\nView my reflections · View my action plan"
+  },
+  {
+    "objectID": "reflections.html",
+    "href": "reflections.html",
+    "title": "Reflections",
+    "section": "",
+    "text": "I chose Rolfe’s “What? So what? Now what?” model because it connects practical experience with learning and future action. Its simple structure also suits the weekly reviews I plan to conduct."
+  },
+  {
+    "objectID": "reflections.html#reflection-model",
+    "href": "reflections.html#reflection-model",
+    "title": "Reflections",
+    "section": "",
+    "text": "I chose Rolfe’s “What? So what? Now what?” model because it connects practical experience with learning and future action. Its simple structure also suits the weekly reviews I plan to conduct."
+  },
+  {
+    "objectID": "reflections.html#transition-to-the-msc",
+    "href": "reflections.html#transition-to-the-msc",
+    "title": "Reflections",
+    "section": "Transition to the MSc",
+    "text": "Transition to the MSc\n\nWhat?\nMoving from undergraduate study in economic statistics to the MSc has introduced me to unfamiliar medical topics and placed greater demands on my programming skills. In a recent data analysis assignment, I sometimes knew what I wanted to do but could not write the code. I reviewed my notes, asked classmates for help and used AI to help check my code. These steps helped me complete the task.\n\n\nSo what?\nThis experience reinforced the value of combining theory with practice. It helped me recall programming techniques and showed me how seeking support can help me persevere. I feel more confident, although I still need to test my ability to apply these techniques to different datasets.\n\n\nNow what?\nOver the next few weeks, I plan to reproduce a data-processing step or an analysis from a paper relevant to my final project. I will first describe the steps in my own words and then implement them in code."
+  },
+  {
+    "objectID": "reflections.html#reflecting-on-the-swot-activity",
+    "href": "reflections.html#reflecting-on-the-swot-activity",
+    "title": "Reflections",
+    "section": "Reflecting on My SWOT",
+    "text": "Reflecting on My SWOT\n\nWhat?\nMy SWOT analysis highlighted my curiosity, enthusiasm and initiative. It also identified areas I need to strengthen: medical knowledge, my understanding of how research is conducted, and perseverance.\n\n\nSo what?\nRecognising these areas for development made me feel some pressure about keeping up with the course. It also helped clarify where to focus my efforts.\n\n\nNow what?\nFrom 5 December 2026, I plan to read for 20 minutes every Wednesday and Saturday, recording one research question and one medical or health-related concept after each session. Weekly reviews, study reminders and recommendations for papers suited to my current knowledge would help me maintain this routine.\nView my skills development · View my action plan"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yuxuan Chen",
+    "section": "",
+    "text": "King’s College London\nCuriosity · Enthusiasm · Initiative"
+  },
+  {
+    "objectID": "goals.html",
+    "href": "goals.html",
+    "title": "Education & Career Goals",
+    "section": "",
+    "text": "My personal target is to complete my current coursework and final project before June 2027, aiming for marks of 70 or above in both my coursework and final project. Alongside this, I want to strengthen my programming skills and relevant medical knowledge."
+  },
+  {
+    "objectID": "goals.html#short-term-goal",
+    "href": "goals.html#short-term-goal",
+    "title": "Education & Career Goals",
+    "section": "",
+    "text": "My personal target is to complete my current coursework and final project before June 2027, aiming for marks of 70 or above in both my coursework and final project. Alongside this, I want to strengthen my programming skills and relevant medical knowledge."
+  },
+  {
+    "objectID": "goals.html#medium-term-goal",
+    "href": "goals.html#medium-term-goal",
+    "title": "Education & Career Goals",
+    "section": "Medium-term goal",
+    "text": "Medium-term goal\nI aim to begin a PhD in 2028. My research direction is not yet decided, so my initial preparation will focus on reading relevant papers and exploring possible directions."
+  },
+  {
+    "objectID": "goals.html#long-term-goal",
+    "href": "goals.html#long-term-goal",
+    "title": "Education & Career Goals",
+    "section": "Long-term goal",
+    "text": "Long-term goal\nI want to develop my ability to produce reproducible data analyses and explain why an analytical method fits a research question, strengthening my competitiveness in the job market. My first milestone is to demonstrate these capabilities in one shareable final-project case study before September 2027. I intend to build further evidence through future internships and practical projects.\nView my action plan"
+  },
+  {
+    "objectID": "action-plan.html",
+    "href": "action-plan.html",
+    "title": "Action Plan",
+    "section": "",
+    "text": "I will build my foundations in programming and health research, apply them in my MSc final project, and prepare for PhD entry in 2028. The milestones below give me specific tasks, evidence of progress and dates for review.\nThese are personal planning targets. I will check official course, project, PhD and funding deadlines and adjust the plan when necessary."
+  },
+  {
+    "objectID": "action-plan.html#short-term-build-foundations-and-complete-the-msc",
+    "href": "action-plan.html#short-term-build-foundations-and-complete-the-msc",
+    "title": "Action Plan",
+    "section": "Short term: build foundations and complete the MSc",
+    "text": "Short term: build foundations and complete the MSc\nMy priority is to strengthen my programming skills and medical knowledge while aiming for marks of 70 or above in both my coursework and final project.\n\n\n\n\n\n\n\n\nTarget date\nAction\nEvidence of progress\n\n\n\n\nStart 5 December 2026; review 18 December 2026\nRead for 20 minutes every Wednesday and Saturday, beginning with abstracts and introductions related to my course or final project. Ask a teacher to recommend papers suited to my current knowledge.\nFour reading notes by the first review, each recording one research question and one medical or health-related concept in my own words.\n\n\n10 January 2027\nReproduce one small data-processing step from coursework or reference code, using a language relevant to my course or project. Describe the steps before implementing them.\nOne runnable code example, its output and a short explanation of what the code does.\n\n\n31 January 2027\nExamine one analytical method from a paper, focusing on the research question, data requirements and conditions for using it.\nOne method summary with the source, why the method was used and questions to discuss with a teacher or classmate.\n\n\nBefore June 2027\nComplete my coursework and final project as a personal target. Break assignments into small tasks, review progress weekly and use feedback to improve my work.\nCompleted submissions and project outputs. Check progress towards the 70+ grade target when results are released.\n\n\n\nThe June target is my own planning target, not a confirmed programme deadline. I will select the paper, code example and method in relation to my current coursework and final project."
+  },
+  {
+    "objectID": "action-plan.html#medium-term-prepare-for-phd-entry-in-2028",
+    "href": "action-plan.html#medium-term-prepare-for-phd-entry-in-2028",
+    "title": "Action Plan",
+    "section": "Medium term: prepare for PhD entry in 2028",
+    "text": "Medium term: prepare for PhD entry in 2028\nMy research direction is still open. I will use reading and project experience to identify a suitable direction and prepare applications.\n\n\n\n\n\n\n\n\nTarget date\nAction\nEvidence of progress\n\n\n\n\n31 March 2027\nCompare two possible research directions and explore two or three PhD projects or research groups.\nA comparison of my interests, possible research questions, skills to develop, entry requirements, funding and any published deadlines.\n\n\nBefore September 2027\nPrepare one shareable project case study, update my academic CV and research interests, organise available transcripts and discuss references with potential referees.\nA project case study explaining the question, my contribution, methods, results and limitations, plus an initial set of application materials.\n\n\nFrom 2027, following actual application deadlines\nMonitor opportunities for 2028 entry and their funding requirements. Prepare any required proposal, English-language evidence and references. Aim to submit two weeks before each official deadline.\nAn application tracker recording requirements, deadlines, preparation tasks and submission status. Bring preparation forward for earlier deadlines.\n\n\n\nI will check each programme or advertised project’s requirements before preparing an application. PhD entry in 2028 is my goal; admission and funding are not guaranteed outcomes."
+  },
+  {
+    "objectID": "action-plan.html#long-term-develop-core-expertise",
+    "href": "action-plan.html#long-term-develop-core-expertise",
+    "title": "Action Plan",
+    "section": "Long term: develop core expertise",
+    "text": "Long term: develop core expertise\nI want to strengthen my employability through two core capabilities: producing reproducible data analyses and explaining why an analytical method fits a research question.\nMy first milestone is to demonstrate both capabilities in one shareable final-project case study before September 2027, using code, outputs and a clear account of the method’s suitability and limitations. I intend to build further evidence through future internships and practical projects, adding specific milestones as opportunities become available."
+  },
+  {
+    "objectID": "action-plan.html#weekly-routine-and-review",
+    "href": "action-plan.html#weekly-routine-and-review",
+    "title": "Action Plan",
+    "section": "Weekly routine and review",
+    "text": "Weekly routine and review\nTo make the plan manageable, I will start with:\n\nWednesday and Saturday: 20 minutes of reading per session, followed by a short note.\nOnce a week: 30 minutes of coding practice using a small task from my coursework or project.\nOnce a week: a 5–10 minute review of completed tasks, difficulties and the next small steps.\n\nThis routine is a starting point for additional practice, alongside the time required for coursework and my final project. I will review its feasibility on 18 December 2026 and adjust it to my workload.\nDuring each weekly review, I will check whether I have completed both reading sessions and the coding task, saved the notes and outputs, and identified anything I cannot yet explain. If I get stuck, I will break the task down further and prepare a specific question for a classmate or teacher. I would also benefit from study reminders and guidance through a paper suited to my current knowledge.\nEducation & Career Goals · SWOT Analysis · Skills Development · Reflections"
+  },
+  {
+    "objectID": "swot.html",
+    "href": "swot.html",
+    "title": "SWOT Analysis",
+    "section": "",
+    "text": "I take initiative and put ideas into action.\nI approach tasks with enthusiasm and energy.\nI am curious about a wide range of topics."
+  },
+  {
+    "objectID": "swot.html#strengths",
+    "href": "swot.html#strengths",
+    "title": "SWOT Analysis",
+    "section": "",
+    "text": "I take initiative and put ideas into action.\nI approach tasks with enthusiasm and energy.\nI am curious about a wide range of topics."
+  },
+  {
+    "objectID": "swot.html#weaknesses",
+    "href": "swot.html#weaknesses",
+    "title": "SWOT Analysis",
+    "section": "Weaknesses",
+    "text": "Weaknesses\n\nI tend to give up when I encounter difficulties and find it hard to persevere."
+  },
+  {
+    "objectID": "swot.html#opportunities",
+    "href": "swot.html#opportunities",
+    "title": "SWOT Analysis",
+    "section": "Opportunities",
+    "text": "Opportunities\n\nThe MSc final project offers a valuable opportunity to gain practical experience and develop my skills."
+  },
+  {
+    "objectID": "swot.html#threats",
+    "href": "swot.html#threats",
+    "title": "SWOT Analysis",
+    "section": "Threats",
+    "text": "Threats\n\nThe level of difficulty of my coursework and projects may present challenges.\n\nView my action plan"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects & Experience",
+    "section": "",
+    "text": "NoteEvidence status\n\n\n\nThese project summaries are based on the Master CV. Original project artifacts, verified numerical findings and personal reflections have not yet been added."
+  },
+  {
+    "objectID": "projects.html#blended-survival",
+    "href": "projects.html#blended-survival",
+    "title": "Projects & Experience",
+    "section": "Blended Survival Curves and Shiny Visualisation",
+    "text": "Blended Survival Curves and Shiny Visualisation\nRole: Undergraduate Research Contributor\n\nResearch question / focus\nFocus documented in the CV: Survival extrapolation combining trial follow-up with external long-term survival information, and exploration of how blending intervals and weight parameters affect survival estimates.\n\n\nData and methods\n\n\n\n\n\n\n\nComponent\nDetails recorded in the CV\n\n\n\n\nData context\nTrial follow-up and external long-term survival information used in tutorial analyses. The specific dataset and sample size are not identified in the CV.\n\n\nAnalysis\nR; reproduction of blendR tutorial analyses; exploration of blending intervals and weight parameters.\n\n\nVisualisation\nShiny parameter controls and interactive curve displays.\n\n\n\n\n\nMy contribution\n\nReviewed survival extrapolation methods and reproduced blendR tutorial analyses in R, combining trial follow-up with external long-term survival information.\nExplored how blending intervals and weight parameters affect survival estimates; prepared literature notes and a parameter reference guide.\nAssisted with Shiny parameter controls, explanatory notes and example data; tested interactive curve displays and documented usability issues for the team.\n\n\n\nResults and outputs\nThe CV records the following outputs:\n\nLiterature notes and a parameter reference guide.\nDocumented usability issues from testing interactive curve displays.\n\nQuantitative findings about the effects of blending intervals or weight parameters are not reported in the supplied CV.\n\n\nEvidence\nOriginal project artifacts are not yet attached. The CV entry provides a self-reported record of the role and tasks; it is not a substitute for the underlying project materials.\n\n\nWhat I learned\nPersonal reflection to be added by the portfolio author."
+  },
+  {
+    "objectID": "projects.html#green-economy",
+    "href": "projects.html#green-economy",
+    "title": "Projects & Experience",
+    "section": "Green Economy & Energy Development",
+    "text": "Green Economy & Energy Development\nRole: Core Member\nPeriod: Mar. 2024 – Jun. 2024\nLocation: Guangzhou\nFull project title: The Mechanism and Effects of Green Economy on High-Quality Energy Development under the “Dual Carbon” Background\n\nResearch question / focus\nFocus documented in the CV: Associations between green economy and high-quality energy development, including technological progress as a potential mediator, moderation, spatial dependence and regional comparisons.\n\n\nData and methods\n\n\n\n\n\n\n\nComponent\nDetails recorded in the CV\n\n\n\n\nDataset\nPanel data for 30 Chinese provinces, covering 2015–2021. The original data source is not identified in the CV.\n\n\nIndex construction\nGreen economy and energy development quality indices; entropy weighting and SPSS.\n\n\nPanel analysis\nFixed-effects regression in Stata; exploration of technological progress as a potential mediator and assessment of moderation.\n\n\nFurther checks\nPCA for robustness checks; KMO and Bartlett tests.\n\n\nSpatial and regional analysis\nMoran’s I; spatial Durbin models with geographic and economic distance matrices; comparisons across eastern, central and western regions.\n\n\n\n\n\nMy contribution\n\nPrepared and standardised 2015–2021 panel data for 30 Chinese provinces; constructed green economy and energy development quality indices using entropy weighting and SPSS.\nApplied fixed-effects panel regression in Stata to examine associations between green economy and energy development quality; explored technological progress as a potential mediator and assessed moderation.\nUsed PCA for robustness checks and applied KMO and Bartlett tests.\nExamined spatial dependence using Moran’s I and spatial Durbin models with geographic and economic distance matrices; compared eastern, central and western regions.\n\n\n\nResults and outputs\nThe CV records a prepared and standardised panel dataset, constructed indices, and the analyses listed above. It does not report numerical findings, significance levels, or conclusions about mediation, moderation or spatial effects.\n\n\nEvidence\nOriginal project artifacts are not yet attached. The CV entry provides a self-reported record of the role and tasks; it is not a substitute for the underlying project materials.\n\n\nWhat I learned\nPersonal reflection to be added by the portfolio author."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Yuxuan Chen\nInstitute of Psychiatry, Psychology & Neuroscience (IoPPN), King’s College London"
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "Education",
+    "text": "Education\n\nKing’s College London\nMSc Applied Statistical Modelling and Health Informatics\nLondon · Sep. 2026 – Present\nRelevant coursework (in progress): Statistical Modelling for Health Data; Health Informatics and Predictive Analytics.\nCurrent coursework includes health-data quality and bias, predictive-model validation, calibration and subgroup performance assessment.\n\n\nGuangdong University of Foreign Studies\nMajor: Economic Statistics\nGuangzhou · Sep. 2022 – Jun. 2026"
+  },
+  {
+    "objectID": "about.html#professional-skills",
+    "href": "about.html#professional-skills",
+    "title": "About",
+    "section": "Professional Skills",
+    "text": "Professional Skills\nR, Python, SQL, Stata, SPSS and Excel."
+  },
+  {
+    "objectID": "about.html#current-learning",
+    "href": "about.html#current-learning",
+    "title": "About",
+    "section": "Current Learning",
+    "text": "Current Learning\nPGC Video Textbook PRS tutorials (introductory self-study in progress).\nView my Master CV"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Master CV",
+    "section": "",
+    "text": "Yuxuan Chen\nInstitute of Psychiatry, Psychology & Neuroscience (IoPPN), King’s College London\nyuxuan.4.chen@kcl.ac.uk · +44 7741926654\nDownload CV (PDF)"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Master CV",
+    "section": "Education",
+    "text": "Education\n\nKing’s College London\nMSc Applied Statistical Modelling and Health Informatics\nLondon · Sep. 2026 – Present\nRelevant coursework (in progress): Statistical Modelling for Health Data; Health Informatics and Predictive Analytics.\nCurrent coursework includes health-data quality and bias, predictive-model validation, calibration and subgroup performance assessment.\n\n\nGuangdong University of Foreign Studies\nMajor: Economic Statistics\nGuangzhou · Sep. 2022 – Jun. 2026"
+  },
+  {
+    "objectID": "cv.html#research-project-experience",
+    "href": "cv.html#research-project-experience",
+    "title": "Master CV",
+    "section": "Research & Project Experience",
+    "text": "Research & Project Experience\n\nBlended Survival Curves and Shiny Visualisation\nUndergraduate Research Contributor\n\nReviewed survival extrapolation methods and reproduced blendR tutorial analyses in R, combining trial follow-up with external long-term survival information.\nExplored how blending intervals and weight parameters affect survival estimates; prepared literature notes and a parameter reference guide.\nAssisted with Shiny parameter controls, explanatory notes and example data; tested interactive curve displays and documented usability issues for the team.\n\n\n\nThe Mechanism and Effects of Green Economy on High-Quality Energy Development under the “Dual Carbon” Background\nCore Member\nGuangzhou · Mar. 2024 – Jun. 2024\n\nPrepared and standardised 2015–2021 panel data for 30 Chinese provinces; constructed green economy and energy development quality indices using entropy weighting and SPSS.\nApplied fixed-effects panel regression in Stata to examine associations between green economy and energy development quality; explored technological progress as a potential mediator and assessed moderation.\nUsed PCA for robustness checks and applied KMO and Bartlett tests.\nExamined spatial dependence using Moran’s I and spatial Durbin models with geographic and economic distance matrices; compared eastern, central and western regions."
+  },
+  {
+    "objectID": "cv.html#data-analysis-experience",
+    "href": "cv.html#data-analysis-experience",
+    "title": "Master CV",
+    "section": "Data Analysis Experience",
+    "text": "Data Analysis Experience\n\nStudent Performance Data Analysis\nData Analysis Intern, Guangda Education\n\nCleaned and standardised student assessment data using SQL, Excel and Python (pandas); reconciled differing score scales and missing or anomalous records, then calculated school-level and semester-level performance summaries.\nUsed R (dplyr, ggplot2) to compare performance across schools and semesters; prepared visual reports and discussed findings with education consultants.\n\n\n\nHaizhu District Audit Bureau\nGeneral Assistant\nGuangzhou · Jul. 2024 – Aug. 2024\n\nAssisted with financial data preparation using Python, SQL and Excel; aligned fields and units across datasets and flagged missing or inconsistent records for review.\nCross-checked financial data against supporting records and contributed to audit documentation, data summaries and the organisation of audit materials."
+  },
+  {
+    "objectID": "cv.html#professional-skills",
+    "href": "cv.html#professional-skills",
+    "title": "Master CV",
+    "section": "Professional Skills",
+    "text": "Professional Skills\nR, Python, SQL, Stata, SPSS and Excel."
+  },
+  {
+    "objectID": "cv.html#awards",
+    "href": "cv.html#awards",
+    "title": "Master CV",
+    "section": "Awards",
+    "text": "Awards\nGuangdong Second Prize, National College Student Statistical Modeling Competition."
+  },
+  {
+    "objectID": "cv.html#current-learning",
+    "href": "cv.html#current-learning",
+    "title": "Master CV",
+    "section": "Current Learning",
+    "text": "Current Learning\nPGC Video Textbook PRS tutorials (introductory self-study in progress)."
+  }
+]
